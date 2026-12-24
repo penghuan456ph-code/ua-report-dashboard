@@ -1,0 +1,25 @@
+name: Ads Daily DingTalk Push
+
+on:
+  schedule:
+    # 北京时间 10:30 = UTC 02:30
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Push previous-day Ads metrics to DingTalk
+        env:
+          ADS_MCP_TOKEN: ${{ secrets.ADS_MCP_TOKEN }}
+          ADS_USER_NAME: ${{ secrets.ADS_USER_NAME }}
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+        run: python3 scripts/push_ads_daily_dingtalk.py
