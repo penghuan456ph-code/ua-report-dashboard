@@ -9,7 +9,7 @@
       "2026-12-23"
     ],
     "yesterday": "2026-12-23",
-    "updated_at": "2026-12-24T15:23:47+08:00",
+    "updated_at": "2026-12-24T15:29:02+08:00",
     "source": "Ads MCP · 投后口径",
     "notes": [
       "日期规则与 AF 日报一致：as_of=UTC 今天；近三日=as_of-3…as_of-1",
@@ -19,6 +19,7 @@
       "Yaha：注册率=af_signup_per_activation；Day0_留存(设备维度)=af_returned_1day_per_af_signup（仅 as_of≥date+2 展示）",
       "Yaahlan Android 分渠道仅 Google / Facebook / TikTok",
       "Yaha 分区：Android 系列名含 hindi→印度 / arabic→阿语区 / portuguese→巴西；注册率与次留按安装加权，LTV(0)/CAC 按花费加权",
+      "Yaahlan AIAgent：package=yaahlan 且代理方式 agent_type=AIAgent 的近三日分日，指标与 Yaahlan 整体表相同",
       "分日表最新一日：花费/安装/注册/成本相对前日（分区表按同分区）变动>20% 标红",
       "与 AF Cohort 口径不同，请勿直接混比绝对值"
     ]
@@ -209,6 +210,44 @@
       "reg_rate": 1.4,
       "d0_retention": null,
       "ltv0_cac_nonr": null
+    }
+  ],
+  "yaahlan_aiagent_daily": [
+    {
+      "date": "2026-12-21",
+      "cash_cost": 4021.43,
+      "signup": 1423,
+      "cpa": 2.83,
+      "activation": 1874,
+      "cpi": 2.15,
+      "ltv0_cac_nonr": 0.0168,
+      "pay_rate": 0.007,
+      "payers_nonr": 9,
+      "arppu_d0_nonr": 7.4889
+    },
+    {
+      "date": "2026-12-22",
+      "cash_cost": 4189.2,
+      "signup": 1553,
+      "cpa": 2.7,
+      "activation": 2090,
+      "cpi": 2.0,
+      "ltv0_cac_nonr": 0.0095,
+      "pay_rate": 0.0109,
+      "payers_nonr": 17,
+      "arppu_d0_nonr": 2.3533
+    },
+    {
+      "date": "2026-12-23",
+      "cash_cost": 4871.12,
+      "signup": 2659,
+      "cpa": 1.83,
+      "activation": 3573,
+      "cpi": 1.36,
+      "ltv0_cac_nonr": 0.01,
+      "pay_rate": 0.0071,
+      "payers_nonr": 19,
+      "arppu_d0_nonr": 2.5647
     }
   ]
 }

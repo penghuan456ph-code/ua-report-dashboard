@@ -36,6 +36,10 @@ App 权限入口为 `app_name=yaahlan`，用 `package` 区分产品：
 按系列名分区：`hindi`→印度 / `arabic`→阿语区 / `portuguese`→巴西  
 注册率、次留按安装加权；LTV(0)/CAC 按花费加权
 
+### 5. Yaahlan AIAgent 近三日（daily）
+筛选：`package=yaahlan`，`agent_type IN ["AIAgent"]`  
+指标与第 1 张 Yaahlan 整体表相同，写入 `yaahlan_aiagent_daily`
+
 ## 写回
 1. 覆盖写入 `data/ads-daily-report.json`
 2. 运行：`python3 scripts/build_ads_daily_html.py`
